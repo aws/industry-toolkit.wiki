@@ -1,4 +1,4 @@
-# 01: Getting Started
+# Getting Started
 
 Welcome to the Industry Toolkit! This guide provides an overview of how to get started with creating and managing your API-first, composable architectures. The Industry Toolkit offers powerful tools and templates to streamline the process of building APIs and services in a consistent and idiomatic way.
 
