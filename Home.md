@@ -22,7 +22,7 @@ API-first is a development approach where the design and development of the API 
 - **Consistency:** Ensures that all services interact with each other in a standardized way, reducing integration issues.
 - **Collaboration:** Facilitates better collaboration among teams, as the API contract is clear and defined from the start.
 - **Flexibility:** Allows for the independent development of front-end and back-end services, as both rely on the same API.
-- **Documentation:** Provides automatically generated and up-to-date documentation, making it easier for developers to understand and use the API.
+- **Documentation:** Provides automatically generated, up-to-date documentation, making it easier for developers to understand and use the API.
 
 ### Composable Architecture
 
@@ -46,7 +46,7 @@ Composable architecture refers to designing software systems using a modular app
    - Customizable templates to fit specific project needs.
 
 3. **Documentation:**
-   - Automated generation of comprehensive and interactive API documentation.
+   - Automated generation of comprehensive, interactive API documentation.
    - Tools to keep documentation in sync with the latest API changes.
 
 4. **Server Implementations:**
