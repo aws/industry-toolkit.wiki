@@ -4,6 +4,13 @@
 
 The Industry Toolkit is a powerful suite of tools designed to empower developers in creating API-first, composable architectures. It streamlines the process of building and managing APIs, along with the associated SDKs, documentation, and server implementations in a variety of programming languages. By adhering to modern development practices, the Industry Toolkit helps teams create robust, scalable, and maintainable software systems.
 
+## Quick Start
+
+To get started with the Industry Toolkit, developers can follow the detailed steps provided in separate wiki pages:
+
+1. [**Create an API Pipeline**](Create-an-API-Pipeline) - Learn how to set up a complete API pipeline from design to deployment.
+2. [**Create a Service Implementation**](Create-a-Service-Implementation) - Understand how to implement the server-side logic using cloud-native patterns.
+
 ## Key Concepts
 
 ### API-First
@@ -57,13 +64,6 @@ Composable architecture refers to designing software systems using a modular app
 7. **Reference Implementations:**
    - Includes reference implementations for various industry domains, helping developers jumpstart their projects with proven patterns.
    - Ensures that the solutions are cloud-native and aligned with industry best practices.
-
-## Getting Started
-
-To get started with the Industry Toolkit, developers can follow the detailed steps provided in separate wiki pages:
-
-1. [**Create an API Pipeline**](Create-an-API-Pipeline) - Learn how to set up a complete API pipeline from design to deployment.
-2. [**Create a Service Implementation**](Create-a-Service-Implementation) - Understand how to implement the server-side logic using cloud-native patterns.
 
 These guides provide everything you need to start building API-first, composable architectures using the Industry Toolkit. Whether you're creating a new project from scratch or integrating with an existing system, the toolkit offers reference implementations and best practices to ensure success.
 
