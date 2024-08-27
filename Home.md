@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Industry Toolkit is a powerful suite of tools designed to empower developers in creating API-first, composable architectures. It streamlines the process of building and managing APIs, along with the associated SDKs, documentation, and server implementations in a variety of programming languages. By adhering to modern development practices, the Industry Toolkit helps teams create robust, scalable, and maintainable software systems.
+The Industry Toolkit is a powerful suite of tools designed from the ground up with Generative AI (GenAI) in mind, empowering developers to create API-first, composable architectures. It streamlines the process of building and managing APIs, along with the associated SDKs, documentation, and server implementations in a variety of programming languages. By adhering to modern development practices, the Industry Toolkit helps teams create robust, scalable, and maintainable software systems, all while integrating cutting-edge AI capabilities.
 
 ## Quick Start
 
@@ -65,5 +65,10 @@ Composable architecture refers to designing software systems using a modular app
    - Includes reference implementations for various industry domains, helping developers jumpstart their projects with proven patterns.
    - Ensures that the solutions are cloud-native and aligned with industry best practices.
 
-These guides provide everything you need to start building API-first, composable architectures using the Industry Toolkit. Whether you're creating a new project from scratch or integrating with an existing system, the toolkit offers reference implementations and best practices to ensure success.
+8. **GenAI Powered by Amazon Bedrock:**
+   - The Industry Toolkit leverages [Amazon Bedrock](https://aws.amazon.com/bedrock/) to integrate Generative AI capabilities, enabling developers to build intelligent applications with cutting-edge AI models.
 
+9. **Amazon Q:**
+   - Integrates with [Amazon Q](https://aws.amazon.com/q) to provide developers with advanced tools for managing and scaling their API-first architectures, enhancing productivity and collaboration.
+
+These guides provide everything you need to start building API-first, composable architectures using the Industry Toolkit. Whether you're creating a new project from scratch or integrating with an existing system, the toolkit offers reference implementations and best practices to ensure success.
