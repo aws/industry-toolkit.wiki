@@ -1,4 +1,4 @@
-# 02: Reference Implementations
+# Reference Implementations
 
 The Industry Toolkit provides reference implementations for various industry domains. These implementations are designed to help developers quickly start their projects by leveraging proven patterns and best practices.
 
