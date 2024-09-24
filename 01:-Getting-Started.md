@@ -1,25 +1,27 @@
-# Install the Industry Toolkit
+# Getting Started with the Industry Toolkit
 
-This is the first step in setting up the Industry Toolkit. In this step, you'll install the toolkit into your AWS account, which will provide the necessary tools to create, implement, and deploy APIs.
+This guide will walk you through the complete process of installing the Industry Toolkit, creating an API, generating a server to host the API, and deploying it. Follow the steps below to set up your API and server in AWS.
 
 ## Steps Overview
 
-1. **Install the Industry Toolkit**  
+1. [Install the Industry Toolkit](#install-the-industry-toolkit)  
 2. [Create an API](#create-an-api)  
 3. [Create a Server](#create-a-server)  
 4. [Deploy](#deploy)  
 
-*You are currently on Step 1: Install the Industry Toolkit*
-
 ---
 
-## Prerequisites
+## <a name="install-the-industry-toolkit"></a>Install the Industry Toolkit
 
-Before installing the Industry Toolkit, ensure you have the following:
+This is the first step in setting up the Industry Toolkit in your AWS account. The toolkit provides tools to define APIs, generate server implementations, and deploy them.
 
-- An AWS account with sufficient permissions to deploy resources.
-- AWS CLI installed and configured on your machine.
-- Basic familiarity with AWS services and CLI commands.
+### Prerequisites
+
+Ensure you have the following before proceeding:
+
+- An AWS account with the necessary permissions.
+- AWS CLI installed and configured on your local machine.
+- Basic understanding of AWS services and CLI.
 
 ## Step 1: Install the Toolkit
 
@@ -30,18 +32,19 @@ To install the Industry Toolkit in your AWS account, follow these steps:
    
    ```bash
    git clone https://github.com/aws/industry-toolkit.git
+   ```
+2. **Use CDK to Install the Toolkit**:
+   ```bash
    cd tools/service-builder/cdk
    cdk synth
    cdk deploy
    ```
 
-2. **Note the Lambda invocation URL**:  
+3. **Note the Lambda invocation URL**:  
    Keep track of this URL as you will need it to execute the next steps.
    
-### Next Steps
+<a name="create-an-api"></a>Create a Service Pipeline
 
-Once the toolkit is installed, you're ready to start creating your API. Proceed to the next step to define your API.
+After installing the toolkit, the next step is to create an API definition along with our pipeline to build client SDKs and a server implementation. In this example we will create a pipeline that creates Typescript and Java client SDKs and a Java server running in the Spring Boot framework. 
 
-***
-
-Next: [Create an API](https://github.com/aws/industry-toolkit/wiki/01%3A-Getting-Started/_edit#create-an-api)
+Service Pipeline Creation Steps
