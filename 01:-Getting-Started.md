@@ -5,9 +5,8 @@ This guide will walk you through the complete process of installing the Industry
 ## Steps Overview
 
 1. [Install the Industry Toolkit](#install-the-industry-toolkit)  
-2. [Create an API](#create-an-api)  
-3. [Create a Server](#create-a-server)  
-4. [Deploy](#deploy)  
+2. [Create a Service Pipeline](#create-a-service-pipeline)  
+3. [Deploy your Service](#create-a-server)  
 
 ---
 
