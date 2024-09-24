@@ -48,4 +48,4 @@ After installing the toolkit, the next step is to create an API definition along
 
 Service Pipeline Creation Steps
 
-## <a name="deploy-your-service"></a>Deploy Your Service
+## <a name="deploy-your-service"></a>Deploy your Service
