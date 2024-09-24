@@ -1,23 +1,53 @@
-# Getting Started
+# Getting Started with the Industry Toolkit
 
-Welcome to the Industry Toolkit! This guide provides an overview of how to get started with creating and managing your API-first, composable architectures. The Industry Toolkit offers powerful tools and templates to streamline the process of building APIs and services in a consistent and idiomatic way.
+This guide will walk you through the steps for installing the Industry Toolkit, creating an API, generating a server implementation to host the API, and deploying it. By the end of the process, you will have a functional API hosted on a server and deployed in AWS.
 
-## Creating an API Pipeline
+## Overview of Steps
 
-The first step in building your API-first architecture is to create an API pipeline. The Industry Toolkit includes a **Pipeline Builder**, which is a CodeBuild pipeline designed to generate GitHub repositories from predefined templates. This ensures that your projects are consistently structured and use language-specific idiomatic tools.
+1. [Install the Industry Toolkit](#install-the-industry-toolkit)  
+   Instructions for setting up the Industry Toolkit in your AWS environment.
 
-For detailed instructions on setting up an API pipeline, please refer to the [Create an API Pipeline](Create-an-API-Pipeline) page.
+2. [Create an API](#create-an-api)  
+   Define and create an API using OpenAPI or another supported format.
 
-## Building a Service
+3. [Generate a Server Implementation](#generate-a-server-implementation)  
+   Generate a server that hosts your API, with support for frameworks like Java (Spring Boot).
 
-After setting up your API pipeline, the next step is to build the corresponding service implementation. The Industry Toolkit provides tools to help you scaffold and develop cloud-native services that align with your API definitions.
+4. [Deploy Your API](#deploy-your-api)  
+   Deploy the server implementation and API to AWS.
 
-For a detailed guide on building a service, please refer to the [Create a Service Implementation](Create-a-Service-Implementation) page.
+## Prerequisites
 
-## Creating a Composable Deployment
+Before you begin, ensure you have the following:
 
-Once your services and APIs are built, the next step is to deploy them using a composable architecture. The Industry Toolkit supports creating modular, cloud-native deployments that allow each component to be independently deployed, scaled, and managed.
+- An AWS account with the necessary permissions.
+- AWS CLI configured on your local machine.
+- A basic understanding of APIs and server-side development.
 
-For detailed instructions on creating a composable deployment, please refer to the [Create a Composable Deployment](Create-a-Composable-Deployment) page.
+## Step 1: Install the Industry Toolkit
+
+The first step is to install the Industry Toolkit in your AWS account. This toolkit provides the tools needed to define APIs, generate server implementations, and deploy them.
+
+[Click here to install the Industry Toolkit](#) and follow the setup instructions.
+
+## Step 2: Create an API
+
+After installation, you can create your API definition. The Industry Toolkit supports OpenAPI and other formats to help define your API structure.
+
+[Learn how to create an API](#) by following the instructions provided in this section.
+
+## Step 3: Generate a Server Implementation
+
+Once your API is defined, you can generate a server to host it. The toolkit supports several frameworks, including Java (Spring Boot), and allows configuration options like Java version, Spring version, and more.
+
+[Generate your server implementation](#) using the provided guide.
+
+## Step 4: Deploy Your API
+
+After generating the server, the final step is to deploy it. The toolkit facilitates deployment to AWS, making the API available for use.
+
+[Learn how to deploy your API](#) by following the deployment instructions.
 
 ---
+
+This guide provides the basic steps needed to define, implement, and deploy an API. For more detailed configurations and additional features, refer to the accompanying documentation.
