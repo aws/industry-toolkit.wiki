@@ -23,7 +23,7 @@ Ensure you have the following before proceeding:
 - AWS CLI installed and configured on your local machine.
 - Basic understanding of AWS services and CLI.
 
-## Step 1: Install the Toolkit
+#### Step 1: Install the Toolkit
 
 To install the Industry Toolkit in your AWS account, follow these steps:
 
@@ -43,8 +43,10 @@ To install the Industry Toolkit in your AWS account, follow these steps:
 3. **Note the Lambda invocation URL**:  
    Keep track of this URL as you will need it to execute the next steps.
    
-<a name="create-an-api"></a>Create a Service Pipeline
+## <a name="create-a-service-pipeline"></a>Create a Service Pipeline
 
 After installing the toolkit, the next step is to create an API definition along with our pipeline to build client SDKs and a server implementation. In this example we will create a pipeline that creates Typescript and Java client SDKs and a Java server running in the Spring Boot framework. 
 
 Service Pipeline Creation Steps
+
+## <a name="deploy-your-service"></a>Deploy Your Service
