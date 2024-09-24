@@ -6,7 +6,7 @@ This guide will walk you through the complete process of installing the Industry
 
 1. [Install the Industry Toolkit](#install-the-industry-toolkit)  
 2. [Create a Service Pipeline](#create-a-service-pipeline)  
-3. [Deploy your Service](#create-a-server)  
+3. [Deploy Your Service](#deploy-your-service)  
 
 ---
 
@@ -48,4 +48,4 @@ After installing the toolkit, the next step is to create an API definition along
 
 Service Pipeline Creation Steps
 
-## <a name="deploy-your-service"></a>Deploy your Service
+## <a name="deploy-your-service"></a>Deploy Your Service
