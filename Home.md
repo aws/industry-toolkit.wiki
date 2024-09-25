@@ -6,10 +6,7 @@ The Industry Toolkit is a powerful suite of tools designed from the ground up wi
 
 ## Quick Start
 
-To get started with the Industry Toolkit, developers can follow the detailed steps provided in separate wiki pages:
-
-1. [**Create an API Pipeline**](Create-an-API-Pipeline) - Learn how to set up a complete API pipeline from design to deployment.
-2. [**Create a Service Implementation**](Create-a-Service-Implementation) - Understand how to implement the server-side logic using cloud-native patterns.
+To get started with the Industry Toolkit, visit the [quick start guide](01:-Getting-Started).
 
 ## Key Concepts
 
