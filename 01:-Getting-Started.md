@@ -50,7 +50,7 @@ After installing the toolkit, the next step is to create an API definition along
 
 Service Pipeline Creation Steps
 1. **Creating a Config**:
-   The [Service Builder](Service-Builder) requires a valid configuration that tells it what to generate. You can configure the types of SDKs that are created and the type of server that's created with this configuration. See the [Service Builder](#) page for more information.
+   The [Service Builder](Service-Builder) requires a valid configuration that tells it what to generate. You can configure the types of SDKs that are created and the type of server that's created with this configuration. See the [Service Builder](Service-Builder) page for more information.
 
    Let's start with a JSON config that will create a pipeline that builds Java and Typescript SDKs and a Java server running in Spring Boot:
 
