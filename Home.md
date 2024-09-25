@@ -6,7 +6,7 @@ The Industry Toolkit is a powerful suite of tools designed from the ground up wi
 
 ## Quick Start
 
-To get started with the Industry Toolkit, visit the [quick start guide](01:-Getting-Started).
+To get started with the Industry Toolkit, visit the [Getting Started](./01%3A%20Getting%20Started) page.
 
 ## Key Concepts
 
