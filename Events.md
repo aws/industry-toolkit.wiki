@@ -26,7 +26,7 @@ This event inherits the following required fields from the `EventBase` schema de
 
 ### Event JSON
 
-```json
+```yaml
 openapi: 3.0.0
 info:
   title: Item Added to Cart Event
