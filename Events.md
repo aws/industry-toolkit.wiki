@@ -16,7 +16,7 @@ To ensure consistency and interoperability, events in the Industry Toolkit follo
 | `sender`     | `string` | The system or service that emitted the event.                            | `"cart-service"`                           |
 
 ## Example Event - ItemAddedToCartEvent
-This event inherits the following required fields from the `EventBase` schema defined in [event-base.openapi.yaml](https://raw.githubusercontent.com/aws-samples/industry-reference-models/refs/heads/main/domains/retail/models/product-catalog/model/product-catalog.openapi.yaml):
+This event inherits the following required fields from the `EventBase` schema defined in [event-base.openapi.yaml](https://raw.githubusercontent.com/aws-samples/industry-reference-models/refs/heads/main/domains/common/event-base.openapi.yaml):
 
 - **eventType**
 - **version**
