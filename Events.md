@@ -27,27 +27,61 @@ This event inherits the following required fields from the `EventBase` schema de
 ### Event JSON
 
 ```json
-{
-  "eventType": "ItemAddedToCart",
-  "version": 1,
-  "eventId": "8bdf761e-1c84-4e31-bbea-59321c1f1292",
-  "timestamp": "2024-10-08T12:45:30Z",
-  "sender": "cart-service",
-  "customerId": "1234567890",
-  "cartId": "abcdefg12345",
-  "items": [
-    {
-      "productId": "9876543210",
-      "name": "Wireless Mouse",
-      "quantity": 1,
-      "price": {
-        "currency": "USD",
-        "amount": 25.99
-      }
-    }
-  ],
-  "totalPrice": {
-    "currency": "USD",
-    "amount": 25.99
-  }
-}
+openapi: 3.0.0
+info:
+  title: Item Added to Cart Event
+  description: An event that triggers when an item is added to the cart.
+  version: 1.0.0
+components:
+  schemas:
+    ItemAddedToCartEvent:
+      allOf:
+        - $ref: 'https://raw.githubusercontent.com/aws-samples/industry-reference-models/refs/heads/main/domains/common/event-base.openapi.yaml#/components/schemas/EventBase'
+        - type: object
+          properties:
+            customerId:
+              type: string
+              description: Unique identifier for the customer.
+              example: "1234567890"
+            cartId:
+              type: string
+              description: Unique identifier for the cart.
+              example: "abcdefg12345"
+            items:
+              type: array
+              description: List of items added to the cart.
+              items:
+                type: object
+                properties:
+                  productId:
+                    type: string
+                    description: Unique identifier for the product.
+                    example: "9876543210"
+                  name:
+                    type: string
+                    description: Name of the product.
+                    example: "Wireless Mouse"
+                  quantity:
+                    type: integer
+                    description: Quantity of the product added to the cart.
+                    example: 1
+                  price:
+                    type: object
+                    properties:
+                      currency:
+                        type: string
+                        example: "USD"
+                      amount:
+                        type: number
+                        format: float
+                        example: 25.99
+            totalPrice:
+              type: object
+              properties:
+                currency:
+                  type: string
+                  example: "USD"
+                amount:
+                  type: number
+                  format: float
+                  example: 25.99
